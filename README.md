@@ -1,24 +1,37 @@
-# Restaurant-Tips-Data-Analysis
+#  Hotel Booking Data Analysis
 End-to-End Data Analysis Project using Python
-## Objective
-To analyze restaurant tipping behavior using Python.
 
-## Dataset
-Tips dataset containing bill amount, tip, gender, smoker status, day, time, and group size.
+##  Project Overview
+This project performs an end-to-end data analysis on hotel booking data
+to understand booking behavior, cancellations, and customer patterns.
 
-## Tools Used
+##  Dataset
+The dataset includes information such as:
+- Hotel type
+- Booking status (Canceled / Not Canceled)
+- Lead time
+- Arrival date
+- Customer type
+- Stay duration
+
+##  Tools & Libraries
 - Python
 - Pandas
+- NumPy
 - Matplotlib
 
-## Steps Performed
-- Data Cleaning
-- Feature Engineering
+##  Analysis Performed
+- Data cleaning and preprocessing
+- Handling categorical variables
 - Exploratory Data Analysis (EDA)
-- Business Insights
+- Visualizations using Matplotlib
+- Business insights generation
 
-## Key Insights
-- Higher tips during dinner time
-- Weekend shows higher customer count
-- Total bill is positively correlated with tip
+##  Key Insights
+- City hotels have higher cancellation rates
+- Longer lead time increases cancellation probability
+- Most bookings occur during peak seasons
 
+##  Conclusion
+This analysis helps hotels understand customer behavior and
+optimize booking and cancellation policies.
